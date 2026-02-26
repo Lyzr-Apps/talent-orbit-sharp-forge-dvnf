@@ -1,0 +1,53 @@
+{
+  "agents": [
+    {
+      "name": "Candidate Sourcing Agent",
+      "agent_id": "699fe8d32f2d2960b9e28513",
+      "type": "independent",
+      "provider": "perplexity",
+      "model": "sonar-pro"
+    },
+    {
+      "name": "Candidate Matching Agent",
+      "agent_id": "699fe8d37bf6b8522023831d",
+      "type": "independent",
+      "provider": "openai",
+      "model": "gpt-4.1"
+    },
+    {
+      "name": "Candidate Evaluation Agent",
+      "agent_id": "699fe8d310134bfe58ea5f8f",
+      "type": "independent",
+      "provider": "openai",
+      "model": "gpt-4.1"
+    },
+    {
+      "name": "Interview Scheduler Agent",
+      "agent_id": "699fe8ff10134bfe58ea5f91",
+      "type": "independent",
+      "provider": "openai",
+      "model": "gpt-4.1"
+    },
+    {
+      "name": "Interview Analysis Agent",
+      "agent_id": "699fe91c3b7d3bd4ac508d49",
+      "type": "independent",
+      "provider": "anthropic",
+      "model": "claude-3-5-sonnet-latest"
+    },
+    {
+      "name": "Compensation Negotiation Agent",
+      "agent_id": "699fe8d42f2d2960b9e28517",
+      "type": "independent",
+      "provider": "perplexity",
+      "model": "sonar-pro"
+    },
+    {
+      "name": "Candidate Communication Agent",
+      "agent_id": "699fe8ff97fc9c57f69998a3",
+      "type": "independent",
+      "provider": "openai",
+      "model": "gpt-4.1"
+    }
+  ]
+}

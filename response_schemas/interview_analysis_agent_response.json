@@ -1,0 +1,58 @@
+{
+  "agent_name": "Interview Analysis Agent",
+  "agent_id": "699fe91c3b7d3bd4ac508d49",
+  "description": "Interview evaluation and bias-detection analyst that analyzes interview transcripts to produce structured, unbiased evaluation reports with competency scoring and bias flagging.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "candidate_name": "string",
+    "competency_scores": {
+      "technical_ability": "number",
+      "problem_solving": "number",
+      "communication": "number",
+      "leadership_potential": "number",
+      "cultural_alignment": "number"
+    },
+    "key_strengths": [
+      "string"
+    ],
+    "areas_of_concern": [
+      "string"
+    ],
+    "bias_flags": [
+      "string"
+    ],
+    "recommendation": "string",
+    "recommendation_reasoning": "string",
+    "follow_up_questions": [
+      "string"
+    ],
+    "overall_score": "number"
+  },
+  "example_response": {
+    "candidate_name": "sample string",
+    "competency_scores": {
+      "technical_ability": 0,
+      "problem_solving": 0,
+      "communication": 0,
+      "leadership_potential": 0,
+      "cultural_alignment": 0
+    },
+    "key_strengths": [
+      "sample string"
+    ],
+    "areas_of_concern": [
+      "sample string"
+    ],
+    "bias_flags": [
+      "sample string"
+    ],
+    "recommendation": "sample string",
+    "recommendation_reasoning": "sample string",
+    "follow_up_questions": [
+      "sample string"
+    ],
+    "overall_score": 0
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "agent_name": "Candidate Communication Agent",
+  "agent_id": "699fe8ff97fc9c57f69998a3",
+  "description": "Professional recruitment communications specialist that drafts and sends personalized emails to candidates at each stage of the hiring process, maintaining consistent employer brand voice.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "email_sent": "boolean",
+    "recipient": "string",
+    "subject": "string",
+    "email_type": "string",
+    "email_body": "string",
+    "summary": "string"
+  },
+  "example_response": {
+    "email_sent": false,
+    "recipient": "sample string",
+    "subject": "sample string",
+    "email_type": "sample string",
+    "email_body": "sample string",
+    "summary": "sample string"
+  }
+}

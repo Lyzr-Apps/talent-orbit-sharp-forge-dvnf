@@ -1,0 +1,80 @@
+{
+  "agent_name": "Compensation Negotiation Agent",
+  "agent_id": "699fe8d42f2d2960b9e28517",
+  "description": "Compensation analyst and negotiation strategist that researches market compensation data, analyzes budget constraints, and recommends optimal offer packages with negotiation strategies.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "market_data": {
+      "role": "string",
+      "location": "string",
+      "percentile_25": "string",
+      "percentile_50": "string",
+      "percentile_75": "string",
+      "percentile_90": "string",
+      "data_sources": [
+        "string"
+      ]
+    },
+    "recommended_offer": {
+      "base_salary": "string",
+      "signing_bonus": "string",
+      "annual_bonus": "string",
+      "equity": "string",
+      "benefits_highlights": [
+        "string"
+      ],
+      "total_compensation": "string"
+    },
+    "negotiation_strategy": {
+      "approach": "string",
+      "talking_points": [
+        "string"
+      ],
+      "counter_scenarios": [
+        {
+          "scenario": "string",
+          "response": "string"
+        }
+      ]
+    },
+    "summary": "string"
+  },
+  "example_response": {
+    "market_data": {
+      "role": "sample string",
+      "location": "sample string",
+      "percentile_25": "sample string",
+      "percentile_50": "sample string",
+      "percentile_75": "sample string",
+      "percentile_90": "sample string",
+      "data_sources": [
+        "sample string"
+      ]
+    },
+    "recommended_offer": {
+      "base_salary": "sample string",
+      "signing_bonus": "sample string",
+      "annual_bonus": "sample string",
+      "equity": "sample string",
+      "benefits_highlights": [
+        "sample string"
+      ],
+      "total_compensation": "sample string"
+    },
+    "negotiation_strategy": {
+      "approach": "sample string",
+      "talking_points": [
+        "sample string"
+      ],
+      "counter_scenarios": [
+        {
+          "scenario": "sample string",
+          "response": "sample string"
+        }
+      ]
+    },
+    "summary": "sample string"
+  }
+}

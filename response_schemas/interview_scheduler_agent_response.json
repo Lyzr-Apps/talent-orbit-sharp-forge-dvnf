@@ -1,0 +1,38 @@
+{
+  "agent_name": "Interview Scheduler Agent",
+  "agent_id": "699fe8ff10134bfe58ea5f91",
+  "description": "Interview coordination and scheduling specialist that automates interview scheduling using Google Calendar and Gmail, finding available slots, creating events, and sending confirmation emails.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "scheduled_interviews": [
+      {
+        "candidate_name": "string",
+        "interviewer": "string",
+        "date": "string",
+        "time": "string",
+        "duration": "string",
+        "meeting_link": "string",
+        "status": "string"
+      }
+    ],
+    "scheduling_summary": "string",
+    "emails_sent": "number"
+  },
+  "example_response": {
+    "scheduled_interviews": [
+      {
+        "candidate_name": "sample string",
+        "interviewer": "sample string",
+        "date": "sample string",
+        "time": "sample string",
+        "duration": "sample string",
+        "meeting_link": "sample string",
+        "status": "sample string"
+      }
+    ],
+    "scheduling_summary": "sample string",
+    "emails_sent": 0
+  }
+}

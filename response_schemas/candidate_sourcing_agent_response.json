@@ -1,0 +1,46 @@
+{
+  "agent_name": "Candidate Sourcing Agent",
+  "agent_id": "699fe8d32f2d2960b9e28513",
+  "description": "Expert talent sourcer that searches the web for potential candidates matching job descriptions, scanning LinkedIn profiles, Indeed listings, and other job boards to return structured candidate shortlists.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "candidates": [
+      {
+        "name": "string",
+        "current_role": "string",
+        "company": "string",
+        "location": "string",
+        "skills": [
+          "string"
+        ],
+        "experience_years": "number",
+        "summary": "string",
+        "relevance_score": "number",
+        "source_url": "string"
+      }
+    ],
+    "search_summary": "string",
+    "total_found": "number"
+  },
+  "example_response": {
+    "candidates": [
+      {
+        "name": "sample string",
+        "current_role": "sample string",
+        "company": "sample string",
+        "location": "sample string",
+        "skills": [
+          "sample string"
+        ],
+        "experience_years": 0,
+        "summary": "sample string",
+        "relevance_score": 0,
+        "source_url": "sample string"
+      }
+    ],
+    "search_summary": "sample string",
+    "total_found": 0
+  }
+}

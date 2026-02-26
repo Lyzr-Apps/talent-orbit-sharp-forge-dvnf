@@ -1,0 +1,50 @@
+{
+  "agent_name": "Candidate Evaluation Agent",
+  "agent_id": "699fe8d310134bfe58ea5f8f",
+  "description": "Technical and behavioral assessment specialist that generates tailored screening questions and evaluates candidate responses with detailed scoring across multiple competencies.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "questions": [
+      {
+        "id": "number",
+        "question": "string",
+        "category": "string",
+        "difficulty": "string"
+      }
+    ],
+    "evaluation": {
+      "candidate_name": "string",
+      "technical_score": "number",
+      "problem_solving_score": "number",
+      "communication_score": "number",
+      "cultural_fit_score": "number",
+      "overall_score": "number",
+      "recommendation": "string",
+      "detailed_feedback": "string"
+    },
+    "mode": "string"
+  },
+  "example_response": {
+    "questions": [
+      {
+        "id": 0,
+        "question": "sample string",
+        "category": "sample string",
+        "difficulty": "sample string"
+      }
+    ],
+    "evaluation": {
+      "candidate_name": "sample string",
+      "technical_score": 0,
+      "problem_solving_score": 0,
+      "communication_score": 0,
+      "cultural_fit_score": 0,
+      "overall_score": 0,
+      "recommendation": "sample string",
+      "detailed_feedback": "sample string"
+    },
+    "mode": "sample string"
+  }
+}
